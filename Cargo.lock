@@ -99,7 +99,7 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 name = "meter"
 version = "0.1.0"
 dependencies = [
- "violet",
+ "violet-os-sdk",
 ]
 
 [[package]]
@@ -138,8 +138,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
-name = "violet"
+name = "violet-os-sdk"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ff329dd94af6e28508a8111ee76f0eb5dedf7d178b311655fddd315bda327612"
 dependencies = [
  "fontdue",
  "libc",

@@ -16,16 +16,19 @@ VioletOS Radio checks the combined size of incoming and outgoing IP datagrams fo
 
 ## Build
 
-Use a VioletOS checkout that includes the optional Meter runtime, Radio and Settings changes on branch `codex/cellular-meter`. Follow that checkout’s Moto G Play 2024 prerequisites. The SDK symlink below stays local. Run from this repository.
+Meter builds against the published VioletOS SDK, [`violet-os-sdk`](https://crates.io/crates/violet-os-sdk) on crates.io, so the app itself needs no VioletOS checkout. Run from this repository.
 
 ```sh
-ln -s /absolute/path/to/VioletOS sdk
 cargo test --locked
 # On macOS, render sample PPM previews without a connected phone
 cargo run --locked -- --preview
-# Build the complete developer image from the VioletOS checkout
+```
+
+The complete developer image still comes from a VioletOS checkout that includes the optional Meter runtime, Radio and Settings changes on branch `codex/cellular-meter`. Follow that checkout’s Moto G Play 2024 prerequisites.
+
+```sh
 export VIOLET_METER_DIR="$PWD"
-cd "$(cd sdk && pwd -P)"
+cd /absolute/path/to/VioletOS
 python3 targets/moto-g-play-2024/build.py
 ```
 

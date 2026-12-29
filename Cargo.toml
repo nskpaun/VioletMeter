@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-violet = { path = "sdk/apps/lib/violet", default-features = false }
+violet = { package = "violet-os-sdk", version = "0.1", default-features = false }
 
 [profile.release]
 opt-level = "z"
